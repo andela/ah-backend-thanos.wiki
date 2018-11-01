@@ -28,6 +28,8 @@ The preferred JSON object to be returned by the API should be structured as foll
     "username": "jake",
     "bio": "I work at statefarm",
     "image": "image-link",
+    "first_name": "jake",
+    "last_name":"jake",
     "following": false
   }
 }
