@@ -302,12 +302,11 @@ Example request body:
 
 ```source-json
 {
-  "article": {
     "title": "How to train your dragon",
     "description": "Ever wonder how?",
-    "body": "You have to believe",
-    "tagList": ["reactjs", "angularjs", "dragons"]
-  }
+    "body": "It takes a Jacobian",
+    "image_url": "http://iviidev.info/downloads/image.jpg",
+    "tag_list": ["science", "technology"]
 }
 ```
 
