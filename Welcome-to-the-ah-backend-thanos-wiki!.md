@@ -235,7 +235,7 @@ Authentication optional, returns a Profile
 
 ### Follow user
 
-`POST /api/profiles/:username/follow`
+`POST /api/users/:id/follow`
 
 Authentication required, returns a Profile
 
@@ -243,9 +243,9 @@ No additional parameters required
 
 ### Unfollow user
 
-`DELETE /api/profiles/:username/follow`
+`DELETE /api/users/:id/follow`
 
-Authentication required, returns a Profile
+Authentication required, returns a Message
 
 No additional parameters required
 
